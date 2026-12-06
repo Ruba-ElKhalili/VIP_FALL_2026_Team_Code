@@ -1,0 +1,15 @@
+# Core
+torch>=1.13
+torchvision>=0.14
+numpy
+scikit-learn
+matplotlib
+opencv-python
+pillow
+tqdm
+
+# Optional (only for scripts/visualize_features.py -- Figure 2)
+# The script falls back to PCA / matplotlib if these are missing.
+umap-learn
+seaborn
+pandas

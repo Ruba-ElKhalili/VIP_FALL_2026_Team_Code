@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mbce"
+version = "1.0.0"
+description = "Multi-Band Contrastive Encoding for Frequency-Aware Ultrasound Representation Learning"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    { name = "Satyam Dubey" },
+    { name = "Tanushree Meena" },
+    { name = "Dwarikanath Mahapatra" },
+    { name = "Behzad Bozorgtabar" },
+    { name = "Sudipta Roy", email = "sudiptaroy01@yahoo.com" },
+]
+dependencies = [
+    "torch>=1.13",
+    "torchvision>=0.14",
+    "numpy",
+    "scikit-learn",
+    "matplotlib",
+    "opencv-python",
+    "pillow",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+viz = ["umap-learn", "seaborn", "pandas"]
+
+[project.urls]
+Repository = "https://github.com/dsatyam09/Multi-Band-Contrastive-Encoder"
+
+[tool.setuptools.packages.find]
+include = ["mbce*"]

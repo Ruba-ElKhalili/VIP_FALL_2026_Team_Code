@@ -27,3 +27,9 @@ Raw medical images, patient-level manifests, large datasets, pretrained model we
 **Important:** Scripts and notebooks preserve the authors' original paths and assumptions; they are not necessarily standalone or immediately executable outside their original Colab/Drive environment. Do not treat a missing Task 5 submission as a completed experiment.
 
 Collected from the course Drive on December 6, 2026. Please confirm the complete roster with the team before publishing outside the course.
+
+## Audited ResNet-50 code dependency
+
+Ruba's Task 3/4 notebooks load code from the original MBCE authors' repository. The **exact source revision recorded for Task 4** is linked as a Git submodule in [`dependencies/Multi-Band-Contrastive-Encoder`](dependencies/Multi-Band-Contrastive-Encoder), pinned to `2534bb106026d9d8273714c50d152bd34aadbe71`. Clone with `git clone --recurse-submodules` to retrieve it. This is **not** the same thing as Chelsey's separately adapted MBCE files.
+
+See [`CODE_DEPENDENCY_AUDIT.md`](CODE_DEPENDENCY_AUDIT.md) for the verified notebook relationships and the saved personal-Drive artifacts required to reproduce Task 4 and Task 5. Original model weights and medical-image data stay in Drive.

@@ -14,3 +14,7 @@ Most notebooks were developed on Google Colab and contain absolute paths such as
 The notebook code and explanatory cells were retained, but execution counts and generated cell outputs were cleared for version-control readability. Original output-rich notebooks are preserved in the Drive.
 
 Known missing sources: separate Task 5 notebooks for Chelsey Saydi and Andrew Sleiman were not present in the student deliverable folders when collected on December 6, 2026. These are **not** claims that the experiments were never performed.
+
+## Original MBCE source revision
+
+The upstream MBCE implementation needed by Ruba's Task 4 is linked as a **Git submodule** (not copied/relicensed) at `dependencies/Multi-Band-Contrastive-Encoder`, pinned to commit `2534bb106026d9d8273714c50d152bd34aadbe71`. Clone using `--recurse-submodules`. Ruba's Task 3 downloads `mbce/data/spectral.py` from the upstream `main` branch at runtime, so exact reproduction should use the pinned revision instead. See [CODE_DEPENDENCY_AUDIT.md](CODE_DEPENDENCY_AUDIT.md).

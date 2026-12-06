@@ -1,0 +1,79 @@
+
+BIOMEDCLIP-MBCE — TASK 4 EXPERIMENT SUMMARY
+
+1. MODEL
+BiomedCLIP ViT-B/16 pretrained on biomedical images.
+Only the image encoder was used.
+
+2. ARCHITECTURE
+Input resolution: 224 x 224
+Feature dimension: 512
+Bottleneck dimension: 128
+Projection dimension: 256
+
+Trainable encoder layers:
+- Transformer block 10
+- Transformer block 11
+- Final normalization layer
+
+Earlier encoder layers and pretrained projection were frozen.
+MBCE cross-attention and projection layers were trained.
+
+3. DATASET
+Training images: 6212
+Validation images: 350
+Five views per image:
+- Spatial view 1
+- Spatial view 2
+- Low-frequency view
+- Mid-frequency view
+- High-frequency view
+
+4. TRAINING SETTINGS
+Optimizer: Adam
+Encoder learning rate: 1e-5
+MBCE learning rate: 1e-4
+Batch size: 16
+Epochs: 5
+Random seed: 42
+Temperature: 0.07
+Lambda: 0.5
+
+5. RESULTS
+Final training loss: 0.493284
+Final validation loss: 1.852338
+Best epoch: 5
+Best validation loss: 1.852338
+
+Final training SBCL: 0.966311
+Final validation SBCL: 2.997360
+
+Final training InfoNCE: 0.020257
+Final validation InfoNCE: 0.707315
+
+6. IMPLEMENTATION
+ResNet-50 was replaced with BiomedCLIP.
+The original MBCE cross-attention, SBCL, and InfoNCE
+implementations were retained.
+
+SBCL aligns frequency representations from the same image.
+InfoNCE aligns two augmented spatial representations.
+No disease labels were used during pretraining.
+
+7. CHALLENGES AND LIMITATIONS
+Colab disconnected during training.
+Training was resumed using saved checkpoints.
+
+Unlabeled patient overlap could not be fully verified
+because patient IDs were unavailable.
+
+Validation used deterministic spatial views.
+The validation loss remained above the training loss.
+
+8. CONCLUSION
+BiomedCLIP was successfully integrated with MBCE.
+Five training epochs were completed.
+Training and validation contrastive losses decreased.
+
+Further PC/NPC classification experiments are needed
+to evaluate the learned representations.

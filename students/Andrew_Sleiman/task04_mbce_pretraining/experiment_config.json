@@ -1,0 +1,34 @@
+{
+    "experiment": "BiomedCLIP_MBCE_partial",
+    "pretrained_model": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "encoder": "BiomedCLIP ViT-B/16",
+    "input_size": [
+        224,
+        224
+    ],
+    "feature_dim": 512,
+    "bottleneck_dim": 128,
+    "projection_dim": 256,
+    "trainable_encoder_layers": [
+        "trunk.blocks.10",
+        "trunk.blocks.11",
+        "trunk.norm"
+    ],
+    "frozen_encoder_projection": true,
+    "training_images": 6212,
+    "validation_images": 350,
+    "batch_size": 16,
+    "epochs": 5,
+    "optimizer": "Adam",
+    "encoder_learning_rate": 1e-05,
+    "mbce_learning_rate": 0.0001,
+    "lambda": 0.5,
+    "temperature": 0.07,
+    "seed": 42,
+    "gpu": "Tesla T4",
+    "repository_commit": "2534bb106026d9d8273714c50d152bd34aadbe71",
+    "total_parameters": 89246851,
+    "trainable_parameters": 17232259,
+    "validation_spatial_views": "Original resized view and deterministic horizontal flip",
+    "unlabeled_patient_overlap": "Cannot fully verify without patient IDs"
+}

@@ -1,0 +1,66 @@
+{
+  "experiment": "resnet50_layer4_medical_mbce",
+  "encoder": "torchvision ResNet50 ImageNet1K_V2",
+  "repository_commit": "2534bb106026d9d8273714c50d152bd34aadbe71",
+  "training_data_manifest": "/content/drive/MyDrive/LEPset_Task3_ruba/Task4_ResNet50/train_manifest_after_text_review.csv",
+  "validation_data_manifest": "/content/drive/MyDrive/LEPset_Task3_ruba/Task4_ResNet50/validation_manifest.csv",
+  "data": "Task 3 processed unlabeled LEPset .npy + saved low/mid/high frequency bands",
+  "train_images": 7903,
+  "validation_images": 350,
+  "train_batches_per_epoch": 1975,
+  "image_size": 256,
+  "five_views": [
+    "spatial1",
+    "spatial2",
+    "low",
+    "mid",
+    "high"
+  ],
+  "normalization": "grayscale x3; ImageNet mean/std",
+  "augmentation": {
+    "brightness": 0.1,
+    "contrast": 0.1,
+    "horizontal_flip_p": 0.0,
+    "crop": false
+  },
+  "seed": 42,
+  "requested_epochs": 5,
+  "batch_size": 4,
+  "num_workers": 0,
+  "optimizer": "Adam",
+  "encoder_lr": 1e-05,
+  "mbce_lr": 0.0001,
+  "weight_decay": 0.0,
+  "adam_betas": [
+    0.9,
+    0.999
+  ],
+  "adam_eps": 1e-08,
+  "mixed_precision": true,
+  "lambda": 0.5,
+  "temperature": 0.07,
+  "loss": "lambda*SBCL + (1-lambda)*InfoNCE",
+  "frozen_encoder": [
+    "conv1",
+    "bn1",
+    "layer1",
+    "layer2",
+    "layer3"
+  ],
+  "trainable_encoder": [
+    "layer4"
+  ],
+  "trainable_mbce": [
+    "attn_low",
+    "attn_mid",
+    "attn_high",
+    "spatial_head"
+  ],
+  "checkpoint_every_training_batches": 100,
+  "patient_identity_limitation": "Unlabeled patient IDs not established by Task 3. Exact processed-image overlaps against labeled validation/test are audited, but different frames from the same unidentified patient cannot be ruled out.",
+  "scanner_text_status": "Visible in some frames; no removal performed",
+  "experiment_scope": "Partial encoder training only; NO full-encoder run",
+  "gpu": "Tesla T4",
+  "total_params": 63342531,
+  "trainable_params": 54799235
+}

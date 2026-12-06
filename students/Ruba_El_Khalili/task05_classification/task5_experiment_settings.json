@@ -1,0 +1,51 @@
+{
+  "assignment": "Task 5 LEPset Classification and Baseline Evaluation",
+  "encoder": "ResNet-50",
+  "original_weights": "torchvision ResNet50_Weights.IMAGENET1K_V2",
+  "mbce_weights": "/content/drive/MyDrive/LEPset_Task3_ruba/Task4_ResNet50/resnet50_layer4_medical_mbce/best_model_state.pth",
+  "best_task4_epoch": 2,
+  "splits": "Task3 Results/patient_split_assignments.csv",
+  "inputs": "Task3 preprocessed labeled spatial .npy only",
+  "image_size": 256,
+  "normalization_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "normalization_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "augmentation": {
+    "brightness": 0.1,
+    "contrast": 0.1,
+    "horizontal_flip_p": 0.0,
+    "crop": false
+  },
+  "seed": 42,
+  "lp_epochs": 15,
+  "lp_batch_size": 64,
+  "ft_epochs": 5,
+  "ft_batch_size": 16,
+  "linear_head_lr": 0.0001,
+  "fine_tune_encoder_lr": 1e-05,
+  "weight_decay": 0.0,
+  "adam_betas": [
+    0.9,
+    0.999
+  ],
+  "adam_eps": 1e-08,
+  "loss": "BCEWithLogitsLoss, train-image count positive weight",
+  "ft_trainable": [
+    "layer4",
+    "linear head"
+  ],
+  "selection": "highest validation patient-level AUROC",
+  "threshold": "max validation patient F1",
+  "test_policy": "locked until all four validation-selected models exist",
+  "checkpoint_interval_ft_batches": 50,
+  "gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130"
+}

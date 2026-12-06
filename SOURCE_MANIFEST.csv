@@ -1,0 +1,50 @@
+repository_path,student,source_drive_folder,notes
+students/Andrew_Sleiman/task03_data_preparation/Task_3_LEPset_Data_Preparation.ipynb,Andrew Sleiman,https://drive.google.com/drive/folders/1L67KUn6rIz_HTjhYCtNkce1sfsqeackT,Source-only notebook; outputs cleared
+students/Andrew_Sleiman/task04_mbce_pretraining/BiomedCLIP_Experiment_Summary.txt,Andrew Sleiman,https://drive.google.com/drive/folders/1_MKJEohOlFyrOhKGGSrE8WW_LRXAGvRc,Copied code or config from team Drive
+students/Andrew_Sleiman/task04_mbce_pretraining/Task4_BiomedCLIP_MBCE.ipynb,Andrew Sleiman,https://drive.google.com/drive/folders/1_MKJEohOlFyrOhKGGSrE8WW_LRXAGvRc,Source-only notebook; outputs cleared
+students/Andrew_Sleiman/task04_mbce_pretraining/experiment_config.json,Andrew Sleiman,https://drive.google.com/drive/folders/1_MKJEohOlFyrOhKGGSrE8WW_LRXAGvRc,Copied code or config from team Drive
+students/Andrew_Sleiman/task04_mbce_pretraining/training_history.csv,Andrew Sleiman,https://drive.google.com/drive/folders/1_MKJEohOlFyrOhKGGSrE8WW_LRXAGvRc,Copied code or config from team Drive
+students/Carla_Doumit/task03_data_preparation/Task_3_LEPset_Data_Preparation.ipynb,Carla Doumit,https://drive.google.com/drive/folders/1KYX1VzO3uI0hMZEbmda7y1bdV3m8Zu8r,Source-only notebook; outputs cleared
+students/Carla_Doumit/task04_mbce_pretraining/code/train_vit_mbce.py,Carla Doumit,https://drive.google.com/drive/folders/1TPGlc95ZMQH_WJMkPcSKTjR1ikmVRsR8,Copied code or config from team Drive
+students/Carla_Doumit/task04_mbce_pretraining/code/vit_backbone.py,Carla Doumit,https://drive.google.com/drive/folders/1TPGlc95ZMQH_WJMkPcSKTjR1ikmVRsR8,Copied code or config from team Drive
+students/Carla_Doumit/task04_mbce_pretraining/code/vit_dataset.py,Carla Doumit,https://drive.google.com/drive/folders/1TPGlc95ZMQH_WJMkPcSKTjR1ikmVRsR8,Copied code or config from team Drive
+students/Carla_Doumit/task04_mbce_pretraining/code/vit_mbce.py,Carla Doumit,https://drive.google.com/drive/folders/1TPGlc95ZMQH_WJMkPcSKTjR1ikmVRsR8,Copied code or config from team Drive
+students/Carla_Doumit/task04_mbce_pretraining/code/vit_validation.py,Carla Doumit,https://drive.google.com/drive/folders/1TPGlc95ZMQH_WJMkPcSKTjR1ikmVRsR8,Copied code or config from team Drive
+students/Carla_Doumit/task04_mbce_pretraining/training_config.json,Carla Doumit,https://drive.google.com/drive/folders/1TPGlc95ZMQH_WJMkPcSKTjR1ikmVRsR8,Copied code or config from team Drive
+students/Carla_Doumit/task04_mbce_pretraining/training_history_FINAL.csv,Carla Doumit,https://drive.google.com/drive/folders/1TPGlc95ZMQH_WJMkPcSKTjR1ikmVRsR8,Copied code or config from team Drive
+students/Carla_Doumit/task05_classification/Task5_ViT_Classification.ipynb,Carla Doumit,https://drive.google.com/drive/folders/1F-f8gRY39wl-R-Sg5R0Yb624Maf9jyM5,Source-only notebook; outputs cleared
+students/Carla_Doumit/task05_classification/all_test_metrics.csv,Carla Doumit,https://drive.google.com/drive/folders/1F-f8gRY39wl-R-Sg5R0Yb624Maf9jyM5,Copied code or config from team Drive
+students/Carla_Doumit/task05_classification/shared_results_vit.csv,Carla Doumit,https://drive.google.com/drive/folders/1F-f8gRY39wl-R-Sg5R0Yb624Maf9jyM5,Copied code or config from team Drive
+students/Chelsey_Saydi/task03_data_preparation/LEPset_data_preparation.ipynb,Chelsey Saydi,https://drive.google.com/drive/folders/1aPaF7gw6nisvAi_Eo9zXqsMXYtlCjYX0,Source-only notebook; outputs cleared
+students/Chelsey_Saydi/task04_mbce_pretraining/Task4_MBCE_Encoders.ipynb,Chelsey Saydi,https://drive.google.com/drive/folders/1nw4OLW388eieEWP6ohVDQogGzBVdv5Rw,Source-only notebook; outputs cleared
+students/Chelsey_Saydi/task04_mbce_pretraining/implementation/README.md,Chelsey Saydi,https://drive.google.com/drive/folders/1nw4OLW388eieEWP6ohVDQogGzBVdv5Rw,Copied code or config from team Drive
+students/Chelsey_Saydi/task04_mbce_pretraining/implementation/mbce/__init__.py,Chelsey Saydi,https://drive.google.com/drive/folders/1nw4OLW388eieEWP6ohVDQogGzBVdv5Rw,Copied code or config from team Drive
+students/Chelsey_Saydi/task04_mbce_pretraining/implementation/mbce/data/__init__.py,Chelsey Saydi,https://drive.google.com/drive/folders/1nw4OLW388eieEWP6ohVDQogGzBVdv5Rw,Copied code or config from team Drive
+students/Chelsey_Saydi/task04_mbce_pretraining/implementation/mbce/data/datasets.py,Chelsey Saydi,https://drive.google.com/drive/folders/1nw4OLW388eieEWP6ohVDQogGzBVdv5Rw,Copied code or config from team Drive
+students/Chelsey_Saydi/task04_mbce_pretraining/implementation/mbce/data/spectral.py,Chelsey Saydi,https://drive.google.com/drive/folders/1nw4OLW388eieEWP6ohVDQogGzBVdv5Rw,Copied code or config from team Drive
+students/Chelsey_Saydi/task04_mbce_pretraining/implementation/mbce/losses/__init__.py,Chelsey Saydi,https://drive.google.com/drive/folders/1nw4OLW388eieEWP6ohVDQogGzBVdv5Rw,Copied code or config from team Drive
+students/Chelsey_Saydi/task04_mbce_pretraining/implementation/mbce/losses/contrastive.py,Chelsey Saydi,https://drive.google.com/drive/folders/1nw4OLW388eieEWP6ohVDQogGzBVdv5Rw,Copied code or config from team Drive
+students/Chelsey_Saydi/task04_mbce_pretraining/implementation/mbce/models/__init__.py,Chelsey Saydi,https://drive.google.com/drive/folders/1nw4OLW388eieEWP6ohVDQogGzBVdv5Rw,Copied code or config from team Drive
+students/Chelsey_Saydi/task04_mbce_pretraining/implementation/mbce/models/backbone.py,Chelsey Saydi,https://drive.google.com/drive/folders/1nw4OLW388eieEWP6ohVDQogGzBVdv5Rw,Copied code or config from team Drive
+students/Chelsey_Saydi/task04_mbce_pretraining/implementation/mbce/models/mbce.py,Chelsey Saydi,https://drive.google.com/drive/folders/1nw4OLW388eieEWP6ohVDQogGzBVdv5Rw,Copied code or config from team Drive
+students/Chelsey_Saydi/task04_mbce_pretraining/implementation/pyproject.toml,Chelsey Saydi,https://drive.google.com/drive/folders/1nw4OLW388eieEWP6ohVDQogGzBVdv5Rw,Copied code or config from team Drive
+students/Chelsey_Saydi/task04_mbce_pretraining/implementation/requirements.txt,Chelsey Saydi,https://drive.google.com/drive/folders/1nw4OLW388eieEWP6ohVDQogGzBVdv5Rw,Copied code or config from team Drive
+students/Chelsey_Saydi/task04_mbce_pretraining/implementation/scripts/_bootstrap.py,Chelsey Saydi,https://drive.google.com/drive/folders/1nw4OLW388eieEWP6ohVDQogGzBVdv5Rw,Copied code or config from team Drive
+students/Chelsey_Saydi/task04_mbce_pretraining/implementation/scripts/evaluate.py,Chelsey Saydi,https://drive.google.com/drive/folders/1nw4OLW388eieEWP6ohVDQogGzBVdv5Rw,Copied code or config from team Drive
+students/Chelsey_Saydi/task04_mbce_pretraining/implementation/scripts/finetune.py,Chelsey Saydi,https://drive.google.com/drive/folders/1nw4OLW388eieEWP6ohVDQogGzBVdv5Rw,Copied code or config from team Drive
+students/Chelsey_Saydi/task04_mbce_pretraining/implementation/scripts/gradcam.py,Chelsey Saydi,https://drive.google.com/drive/folders/1nw4OLW388eieEWP6ohVDQogGzBVdv5Rw,Copied code or config from team Drive
+students/Chelsey_Saydi/task04_mbce_pretraining/implementation/scripts/pretrain.py,Chelsey Saydi,https://drive.google.com/drive/folders/1nw4OLW388eieEWP6ohVDQogGzBVdv5Rw,Copied code or config from team Drive
+students/Chelsey_Saydi/task04_mbce_pretraining/implementation/scripts/task4_check_task3_outputs.py,Chelsey Saydi,https://drive.google.com/drive/folders/1nw4OLW388eieEWP6ohVDQogGzBVdv5Rw,Copied code or config from team Drive
+students/Chelsey_Saydi/task04_mbce_pretraining/implementation/scripts/task4_collect_comparison.py,Chelsey Saydi,https://drive.google.com/drive/folders/1nw4OLW388eieEWP6ohVDQogGzBVdv5Rw,Copied code or config from team Drive
+students/Chelsey_Saydi/task04_mbce_pretraining/implementation/scripts/task4_make_validation_views.py,Chelsey Saydi,https://drive.google.com/drive/folders/1nw4OLW388eieEWP6ohVDQogGzBVdv5Rw,Copied code or config from team Drive
+students/Chelsey_Saydi/task04_mbce_pretraining/implementation/scripts/task4_pretrain.py,Chelsey Saydi,https://drive.google.com/drive/folders/1nw4OLW388eieEWP6ohVDQogGzBVdv5Rw,Copied code or config from team Drive
+students/Chelsey_Saydi/task04_mbce_pretraining/implementation/scripts/visualize_features.py,Chelsey Saydi,https://drive.google.com/drive/folders/1nw4OLW388eieEWP6ohVDQogGzBVdv5Rw,Copied code or config from team Drive
+students/Chelsey_Saydi/task04_mbce_pretraining/task4_comparison.csv,Chelsey Saydi,https://drive.google.com/drive/folders/1nw4OLW388eieEWP6ohVDQogGzBVdv5Rw,Copied code or config from team Drive
+students/Ruba_El_Khalili/task03_data_preparation/Task3_LEPset_Data_Preparation_Final.ipynb,Ruba El Khalili,https://drive.google.com/drive/folders/1Mcx0rfS-IlsqKyjhTp6pOvjD7QEvPon5,Source-only notebook; outputs cleared
+students/Ruba_El_Khalili/task04_mbce_pretraining/Task4_ResNet50_Fast_Resume_Colab.ipynb,Ruba El Khalili,https://drive.google.com/drive/folders/1WiB61ZN-atBKyKjkQdWYgipKUW2EaI1K,Source-only notebook; outputs cleared
+students/Ruba_El_Khalili/task04_mbce_pretraining/Task4_ResNet50_Preparation_Reference.ipynb,Ruba El Khalili,https://drive.google.com/drive/folders/1WiB61ZN-atBKyKjkQdWYgipKUW2EaI1K,Source-only notebook; outputs cleared
+students/Ruba_El_Khalili/task04_mbce_pretraining/settings_fast_resume.json,Ruba El Khalili,https://drive.google.com/drive/folders/1WiB61ZN-atBKyKjkQdWYgipKUW2EaI1K,Copied code or config from team Drive
+students/Ruba_El_Khalili/task05_classification/ResNet50_MBCE_minus_baseline_deltas.csv,Ruba El Khalili,https://drive.google.com/drive/folders/1fhUPr2E6R8M3Dg8mWEWnEzqABwbAQZ8J,Copied code or config from team Drive
+students/Ruba_El_Khalili/task05_classification/ResNet50_all_four_patient_level_test_results.csv,Ruba El Khalili,https://drive.google.com/drive/folders/1fhUPr2E6R8M3Dg8mWEWnEzqABwbAQZ8J,Copied code or config from team Drive
+students/Ruba_El_Khalili/task05_classification/Task5_LEPset_ResNet50_Classification_Colab.ipynb,Ruba El Khalili,https://drive.google.com/drive/folders/1fhUPr2E6R8M3Dg8mWEWnEzqABwbAQZ8J,Source-only notebook; outputs cleared
+students/Ruba_El_Khalili/task05_classification/task5_experiment_settings.json,Ruba El Khalili,https://drive.google.com/drive/folders/1fhUPr2E6R8M3Dg8mWEWnEzqABwbAQZ8J,Copied code or config from team Drive

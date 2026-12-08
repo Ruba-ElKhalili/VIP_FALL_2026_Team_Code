@@ -8,7 +8,7 @@ This private repository brings together the source code submitted for the VIP Fa
 |---|---|---|---|---|
 | [Ruba El Khalili](students/Ruba_El_Khalili/) | ResNet-50 | Data preparation | MBCE pretraining | Baseline/MBCE LP and FT |
 | [Chelsey Saydi](students/Chelsey_Saydi/) | MBCE implementation and comparisons | Data preparation | MBCE scripts/package | Not found in shared folder |
-| [Andrew Sleiman](students/Andrew_Sleiman/) | BiomedCLIP | Data preparation | MBCE pretraining | Not found in shared folder |
+| [Andrew Sleiman](students/Andrew_Sleiman/) | BiomedCLIP | Data preparation | MBCE pretraining | Baseline/MBCE LP and FT |
 | [Carla Doumit](students/Carla_Doumit/) | ViT-B/16 | Data preparation | MBCE pretraining | Baseline/MBCE LP and FT |
 
 ## Organization
@@ -26,7 +26,7 @@ Raw medical images, patient-level manifests, large datasets, pretrained model we
 
 **Important:** Scripts and notebooks preserve the authors' original paths and assumptions; they are not necessarily standalone or immediately executable outside their original Colab/Drive environment. Do not treat a missing Task 5 submission as a completed experiment.
 
-Collected from the course Drive on December 6, 2026. Please confirm the complete roster with the team before publishing outside the course.
+Initially collected from the course Drive on December 6, 2026; Andrew's Task 5 submission was added on December 8, 2026. Please confirm the complete roster with the team before publishing outside the course.
 
 ## Audited ResNet-50 code dependency
 

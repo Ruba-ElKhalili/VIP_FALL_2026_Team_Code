@@ -1,3 +1,8 @@
-# Task 5 — Andrew Sleiman
+# Task 5 — Andrew Sleiman (BiomedCLIP)
 
-No Task 5 source notebook or Python script was located in this student's VIP Drive deliverables folder on December 6, 2026. This does **not** establish that the work was not done. Add the original code here if it exists elsewhere.
+- `Task5_BiomedCLIP.ipynb`: original code cells; generated outputs and widget state cleared.
+- `encoder_provenance.json`: encoder and checkpoint provenance.
+- `shared_results_BiomedCLIP.csv` and `delta_metrics.csv`: aggregate patient-level results and MBCE-minus-baseline differences.
+- `interpretation_BiomedCLIP.txt`: author-provided interpretation and limitations.
+
+[Original course Drive submission](https://drive.google.com/drive/folders/15menTEyOTBWfw1XwBsARtGmVZYxbwxBv). Added December 8, 2026. Model checkpoints, cached features, and patient-level prediction files remain in Drive.

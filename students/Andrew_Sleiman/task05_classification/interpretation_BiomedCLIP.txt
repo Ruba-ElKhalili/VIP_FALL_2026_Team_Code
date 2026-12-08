@@ -1,0 +1,6 @@
+LP: test AUROC 0.7213 → 0.6881 (delta -0.0332); F1 0.7910 → 0.7910 (delta +0.0000).
+FT: test AUROC 0.6792 → 0.8036 (delta +0.1244); F1 0.8030 → 0.7939 (delta -0.0091).
+Patient-level test set: 84 patients (56 PC, 28 NPC). Seed 42. AUPRC = average precision.
+Task 4 unknown unlabeled patient IDs prevent complete patient-overlap verification; known path overlap was checked.
+The ResNet-50 spatial-only control and other encoders are separate group deliverables. Interpret effects within each encoder.
+Fine-tuning augmentation is provisional until confirmed by the group; optional multiple seeds have not been run.

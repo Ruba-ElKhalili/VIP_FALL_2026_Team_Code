@@ -48,3 +48,8 @@ students/Ruba_El_Khalili/task05_classification/ResNet50_MBCE_minus_baseline_delt
 students/Ruba_El_Khalili/task05_classification/ResNet50_all_four_patient_level_test_results.csv,Ruba El Khalili,https://drive.google.com/drive/folders/1fhUPr2E6R8M3Dg8mWEWnEzqABwbAQZ8J,Copied code or config from team Drive
 students/Ruba_El_Khalili/task05_classification/Task5_LEPset_ResNet50_Classification_Colab.ipynb,Ruba El Khalili,https://drive.google.com/drive/folders/1fhUPr2E6R8M3Dg8mWEWnEzqABwbAQZ8J,Source-only notebook; outputs cleared
 students/Ruba_El_Khalili/task05_classification/task5_experiment_settings.json,Ruba El Khalili,https://drive.google.com/drive/folders/1fhUPr2E6R8M3Dg8mWEWnEzqABwbAQZ8J,Copied code or config from team Drive
+students/Andrew_Sleiman/task05_classification/Task5_BiomedCLIP.ipynb,Andrew Sleiman,https://drive.google.com/drive/folders/15menTEyOTBWfw1XwBsARtGmVZYxbwxBv,Source-only notebook; outputs cleared
+students/Andrew_Sleiman/task05_classification/delta_metrics.csv,Andrew Sleiman,https://drive.google.com/drive/folders/15menTEyOTBWfw1XwBsARtGmVZYxbwxBv,Copied config or aggregate results from team Drive
+students/Andrew_Sleiman/task05_classification/shared_results_BiomedCLIP.csv,Andrew Sleiman,https://drive.google.com/drive/folders/15menTEyOTBWfw1XwBsARtGmVZYxbwxBv,Copied config or aggregate results from team Drive
+students/Andrew_Sleiman/task05_classification/interpretation_BiomedCLIP.txt,Andrew Sleiman,https://drive.google.com/drive/folders/15menTEyOTBWfw1XwBsARtGmVZYxbwxBv,Copied config or aggregate results from team Drive
+students/Andrew_Sleiman/task05_classification/encoder_provenance.json,Andrew Sleiman,https://drive.google.com/drive/folders/15menTEyOTBWfw1XwBsARtGmVZYxbwxBv,Copied config or aggregate results from team Drive

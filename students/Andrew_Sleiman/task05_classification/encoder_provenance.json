@@ -1,0 +1,12 @@
+{
+  "model_id": "hf-hub:microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+  "original_encoder_tensor_sha256": "c1c51e61d8ef14775a1c90d8cb3a945a7cfd460066f1639b30ee331ff3648e5b",
+  "original_hub_revision": "9f341de24bfb00180f1b847274256e9b65a3a32e",
+  "mbce_checkpoint": "/content/drive/MyDrive/LEPset_Project/BiomedCLIP_Task4/best_checkpoint.pth",
+  "mbce_sha256": "dd52ca17c9d0bf88ac34172ab85d2135213c22516e94c2737806cbbf286cb14e",
+  "mbce_epoch": 5,
+  "mbce_val_loss": 1.8523377323150634,
+  "changed_tensors": 26,
+  "open_clip_version": "4.2.2",
+  "timm_version": "1.0.31"
+}

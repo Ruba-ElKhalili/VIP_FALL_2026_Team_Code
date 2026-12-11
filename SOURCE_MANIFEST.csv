@@ -53,3 +53,6 @@ students/Andrew_Sleiman/task05_classification/delta_metrics.csv,Andrew Sleiman,h
 students/Andrew_Sleiman/task05_classification/shared_results_BiomedCLIP.csv,Andrew Sleiman,https://drive.google.com/drive/folders/15menTEyOTBWfw1XwBsARtGmVZYxbwxBv,Copied config or aggregate results from team Drive
 students/Andrew_Sleiman/task05_classification/interpretation_BiomedCLIP.txt,Andrew Sleiman,https://drive.google.com/drive/folders/15menTEyOTBWfw1XwBsARtGmVZYxbwxBv,Copied config or aggregate results from team Drive
 students/Andrew_Sleiman/task05_classification/encoder_provenance.json,Andrew Sleiman,https://drive.google.com/drive/folders/15menTEyOTBWfw1XwBsARtGmVZYxbwxBv,Copied config or aggregate results from team Drive
+students/Chelsey_Saydi/task04_mbce_pretraining/Task4_MedSigLIP_Pretraining.ipynb,Chelsey Saydi,Personal Drive: MyDrive/MedSigLIP_Task4 (outputs),Source-only notebook; no outputs
+students/Chelsey_Saydi/task05_classification/Task5_MedSigLIP_Classification.ipynb,Chelsey Saydi,Personal Drive: MyDrive/MedSigLIP_Task5 (outputs),Source-only notebook; no outputs
+students/Chelsey_Saydi/task05_classification/all_test_metrics.csv,Chelsey Saydi,Personal Drive: MyDrive/MedSigLIP_Task5,Patient-level test metrics of B-LP and B-FT

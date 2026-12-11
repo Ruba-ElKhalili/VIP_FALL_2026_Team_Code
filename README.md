@@ -7,7 +7,7 @@ This private repository brings together the source code submitted for the VIP Fa
 | Student | Work | Task 3 | Task 4 | Task 5 |
 |---|---|---|---|---|
 | [Ruba El Khalili](students/Ruba_El_Khalili/) | ResNet-50 | Data preparation | MBCE pretraining | Baseline/MBCE LP and FT |
-| [Chelsey Saydi](students/Chelsey_Saydi/) | MBCE implementation and comparisons | Data preparation | MBCE scripts/package | Not found in shared folder |
+| [Chelsey Saydi](students/Chelsey_Saydi/) | MBCE implementation; MedSigLIP | Data preparation | MBCE scripts/package; MedSigLIP pretraining notebook | MedSigLIP baseline LP and FT; MBCE runs pending |
 | [Andrew Sleiman](students/Andrew_Sleiman/) | BiomedCLIP | Data preparation | MBCE pretraining | Baseline/MBCE LP and FT |
 | [Carla Doumit](students/Carla_Doumit/) | ViT-B/16 | Data preparation | MBCE pretraining | Baseline/MBCE LP and FT |
 
